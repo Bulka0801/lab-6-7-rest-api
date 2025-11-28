@@ -1,0 +1,25 @@
+{
+  "name": "rest-api-lab-6-7",
+  "version": "1.0.0",
+  "description": "Лабораторна робота №6-7: REST API для користувачів, публікацій та коментарів (Node.js + Express + SQLite).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "rest",
+    "api",
+    "lab",
+    "node",
+    "express",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7",
+    "cors": "^2.8.5"
+  }
+}
